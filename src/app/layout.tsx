@@ -61,24 +61,12 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <script
-            dangerouslySetInnerHTML={{ __html: `
-              (function(w, d, s, o, f, js, fjs) {
-                w['AriaWidget'] = o;
-                w[o] = w[o] || function() {
-                  (w[o].q = w[o].q || []).push(arguments);
-                };
-                js = d.createElement(s);
-                fjs = d.getElementsByTagName(s)[0];
-                js.id = o;
-                js.src = f;
-                js.async = 1;
-                fjs.parentNode.insertBefore(js, fjs);
-              }(window, document, 'script', 'aria', 'https://widget.aria.so/widget.js'));
-
-              AriaWidget('init', {
-                key: 'aria_jyfuP7zFIe9p0gvDivsSxzWb-W-uPCotDRZWIGAmuig',
-              });
-            `}}
+            dangerouslySetInnerHTML={{ __html: `<script
+  src="https://aria-production-b9d7.up.railway.app/api/widget/widget.js"
+  data-workspace="rohail-butt-portfolio"
+  data-key="aria_umKO7aR2pMtbHO55kKKKG9WkJHAXLhugBx5j3tpWXxQ"
+  async
+></script>`}}
           />
           {children}
         </ThemeProvider>
